@@ -1,0 +1,16 @@
+[package]
+name = "balancer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = { version = "1.0.100" }
+dashmap = "6.1.0"
+log = "0.4.29"
+reqwest = "0.13.1"
+serde = { version = "1.0.228", features=["derive"] }
+serde_yaml = "0.9.34"
+tempfile = "3.24.0"
+tokio = { version = "1.49.0", features = ["rt", "macros", "rt-multi-thread", "net", "time", "signal"]}
+tracing-subscriber = "0.3.22"
+wiremock = "0.6.5"
